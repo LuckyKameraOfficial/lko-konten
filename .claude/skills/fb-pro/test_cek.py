@@ -15,6 +15,16 @@ class TesCek(unittest.TestCase):
             with self.subTest(t):
                 self.assertEqual(status(t, "PANCINGAN"), "GAGAL")
 
+    def test_pilihan(self):
+        for t in ["Komen A atau B", "ketik 1 kalau setuju"]:
+            self.assertEqual(status(t, "PANCINGAN"), "GAGAL")
+        for t in ["Lunasi utang dulu atau dana darurat dulu? Kenapa?", "Yang komen 3 orang"]:
+            self.assertEqual(status(t, "PANCINGAN"), "LOLOS")
+
+    def test_gaya_bahasa(self):
+        self.assertEqual(status("Di era digital, utang makin mudah", "GAYA BAHASA"), "PERIKSA")
+        self.assertEqual(status("Utang sekarang gampang banget", "GAYA BAHASA"), "LOLOS")
+
     def test_kalimat_wajar_lolos(self):
         for t in ["Kalau kamu, pilih lunasi yang mana dulu?", "Aku bagikan ke teman kantor resepnya", "Tulis pendapatmu di komentar",
                   "Produknya sudah aku tag di Reels", "Aku baca semua komentar kalian", "Banyak yang komen mau tidak mau harus utang",

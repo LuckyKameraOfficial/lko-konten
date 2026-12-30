@@ -21,6 +21,9 @@ BAIT = [
 # Kata kunci huruf besar, misalnya: komen LINK
 BAIT_KAPITAL = r"\b(?:[Kk]omen|KOMEN|[Kk]omentar|[Kk]etik|KETIK|[Tt]ulis)\s+(?:kata\s+)?[A-Z]{2,}\b"
 BASI = r"^\W*(?:(?:halo|hallo|hai|hi|hey|assalamu\W?alaikum)\b|selamat (?:pagi|siang|sore|malam)|(?:di|pada) (?:video|postingan|kesempatan) (?:kali )?ini|kali ini (?:aku|saya|kita)|kembali lagi)"
+# Pilihan sebagai suara, misalnya: komen A atau B, ketik 1
+BAIT_PILIHAN = r"\b(?:[Kk]omen|KOMEN|[Kk]omentar|[Kk]etik|KETIK)\s+(?:[A-Z]|\d)\b(?!\s*(?:orang|kali|juta|ribu|x\b))"
+KATA_AI = r"\b(?:menyelami|di era (?:digital|modern)|kesimpulannya|sebagai kesimpulan|tak dapat dipungkiri|tidak dapat dipungkiri|mari kita (?:bahas|simak|telusuri))\b"
 KOMISI = r"#iklan\b|\b(?:komisi|link afiliasi|konten afiliasi|kerja sama berbayar|kemitraan berbayar)\b"
 TANPA_KOMISI = r"\b(?:tanpa|tidak (?:dapat|ada|menerima)|bukan)\s+(?:komisi|link afiliasi|konten afiliasi)\b"
 
@@ -34,6 +37,7 @@ def cek(teks, afiliasi=False, batas=150):
     temuan = [(n, m.group(0)) for n, p in BAIT for m in re.finditer(p, teks, re.I)]
     if not any(n == "pancingan komentar" for n, _ in temuan):
         temuan += [("pancingan komentar", m.group(0)) for m in re.finditer(BAIT_KAPITAL, teks)]
+    temuan += [("pancingan pilihan", m.group(0)) for m in re.finditer(BAIT_PILIHAN, teks)]
     ket = "; ".join(f'{n}: "{k}"' for n, k in temuan)
     hasil.append(("GAGAL", "PANCINGAN", ket) if temuan else ("LOLOS", "PANCINGAN", "tidak ada pola yang dikenali"))
 
@@ -42,6 +46,8 @@ def cek(teks, afiliasi=False, batas=150):
     hasil.append(("GAGAL", "PEMBUKA", f'pembuka basi: "{m.group(0).strip()}"') if m else ("LOLOS", "PEMBUKA", "langsung ke isi"))
     hasil.append(("PERIKSA" if len(baris) > batas else "LOLOS", "BARIS PERTAMA", f"{len(baris)} karakter, patokan {batas}"))
 
+    ai = [m.group(0) for m in re.finditer(KATA_AI, teks, re.I)]
+    hasil.append(("PERIKSA", "GAYA BAHASA", "terdengar kaku: " + ", ".join(ai)) if ai else ("LOLOS", "GAYA BAHASA", "tidak ada kata kaku dari daftar"))
     tagar = len(re.findall(r"(?<!\w)#\w+", teks))
     hasil.append(("PERIKSA" if tagar > 3 else "LOLOS", "TAGAR", f"{tagar} tagar"))
     tautan = len(re.findall(r"https?://|\bwww\.", teks, re.I))

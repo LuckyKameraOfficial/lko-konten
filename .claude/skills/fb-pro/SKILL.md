@@ -1,6 +1,6 @@
 ---
 name: fb-pro
-description: Membuat dan mengevaluasi konten Facebook Pro berbahasa Indonesia (Reels, foto, status teks, Live, afiliasi) dengan 7 faktor viralitas dan pengecekan engagement bait. Pakai saat pengguna minta ide, hook, script, caption, atau rencana konten Facebook, ingin menaikkan penghasilan FB Pro, memasang produk Shopee di Facebook, atau membaca Insights Facebook.
+description: Membuat dan mengevaluasi konten Facebook Pro berbahasa Indonesia (Reels, foto, status teks, Live, afiliasi) dengan 7 faktor viralitas dan pengecekan engagement bait. Pakai saat pengguna minta ide, hook, script, caption, atau rencana konten Facebook, ingin menaikkan followers, jangkauan, atau penghasilan FB Pro, memecah satu konten jadi beberapa postingan, memasang produk Shopee di Facebook, atau membaca Insights Facebook.
 ---
 
 # FB Pro Indonesia
@@ -48,6 +48,16 @@ Buat 3 hook dari rumus berbeda, pilih satu, dan jelaskan alasannya.
 
 Ajakan yang baik adalah pertanyaan yang memang ingin dijawab: "Kalau kamu, pilih lunasi yang mana dulu?" Hindari "komen MAU", "tag 3 teman", dan "like dan share".
 
+Pertanyaan dua pilihan boleh asalkan mengundang alasan: "Lunasi utang dulu atau dana darurat dulu? Kenapa?" Jangan meminta "komen A atau B" atau "ketik 1", karena Meta menurunkan jangkauan postingan yang memancing komentar atau suara.
+
+Pakai bahasa sehari-hari. Hindari kata khas AI seperti "menyelami", "di era digital", dan "kesimpulannya".
+
+Untuk menambah followers, buat seri dengan janji yang jelas ("Bagian 2: cara nego bunga") supaya orang punya alasan kembali. Jaga niche dan jadwal yang sanggup dijalani pengguna.
+
+### Memecah satu konten
+
+Dari satu tulisan panjang atau transkrip milik pengguna, buat sampai 5 status teks dan 2 naskah Reels 30-45 detik. Tiap potongan harus berdiri sendiri dengan sudut pandang berbeda. Kalau bahannya tipis, buat lebih sedikit.
+
 Konten afiliasi wajib menyebut terbuka bahwa ada komisi. Jangan mengaku memakai produk yang belum dipakai. Jangan mengunggah ulang video orang lain.
 
 ## 5. Cek
@@ -65,17 +75,19 @@ Perbaiki semua `GAGAL`. Untuk `PERIKSA`, putuskan sesuai konteks. Alat ini hanya
 2. Tiga hook dan yang dipilih
 3. Script atau isi konten
 4. Caption yang sudah dicek
-5. Sumber fakta dan tren
-6. Checklist 7 faktor: pro dan kontra, orang terkenal, humor, emosi, relate, topik viral, fakta mengejutkan. Sebutkan letak tiap faktor. Kalau ada yang tidak wajar dimasukkan, katakan dan usulkan alternatif.
+5. Tiga contoh balasan untuk komentar yang mungkin muncul, yang menjawab isinya dan melanjutkan obrolan. Jangan membuat komentar palsu dari akun lain.
+6. Sumber fakta dan tren
+7. Checklist 7 faktor: pro dan kontra, orang terkenal, humor, emosi, relate, topik viral, fakta mengejutkan. Sebutkan letak tiap faktor. Kalau ada yang tidak wajar dimasukkan, katakan dan usulkan alternatif.
 
 Pengguna yang memposting sendiri. Jangan memposting otomatis.
 
 ## 7. Evaluasi
 
-Minta data Insights 30-90 hari: tanggal, format, baris pertama, jangkauan, share, komentar, klik, komisi atau pendapatan. Urutkan per format berdasarkan:
+Minta data Insights 30-90 hari: tanggal, format, baris pertama, jangkauan, share, komentar, klik, waktu tonton, followers baru, komisi atau pendapatan. File CSV dari Meta Business Suite bisa langsung dibaca, tetapi jangan commit karena berisi data akun. Urutkan per format sesuai tujuan:
 
-1. Pendapatan per 1.000 jangkauan
-2. Share per 1.000 jangkauan
-3. Jangkauan dibagi median jangkauan akun
+- **Penghasilan:** pendapatan per 1.000 jangkauan
+- **Followers:** followers baru per 1.000 jangkauan
+- **Jangkauan:** jangkauan dibagi median akun, lalu share per 1.000 jangkauan
+- **Retensi Reels:** rata-rata waktu tonton dibagi durasi
 
 Pisahkan postingan beriklan. Dengan kurang dari 15 postingan, sebut polanya masih lemah. Akhiri dengan: apa yang diulang, apa yang dihentikan, dan satu hal yang diuji minggu depan.
