@@ -9,7 +9,7 @@ Tujuannya konten asli yang ditonton sampai habis dan mengarah ke satu sumber pen
 
 ## 1. Baca profil akun
 
-Baca `profil-akun.md` di folder ini. Kalau niche, format andalan, atau contoh gaya bahasa masih `BELUM DIISI`, tanyakan ketiganya sekaligus dalam satu pesan, lalu simpan jawabannya ke file itu. Jangan menebak. Untuk gaya bahasa, minta 3 postingan asli dan tiru panjang kalimat, sapaan, dan kosakatanya.
+Baca `profil-akun.lokal.md` di folder ini. Kalau tidak ada, cari profil akun di memori. Tanyakan niche, format andalan, dan gaya bahasa hanya kalau keduanya kosong, lalu simpan ke `profil-akun.lokal.md` memakai susunan `profil-akun.md`. Repo ini publik: jangan commit profil yang sudah diisi, angka penghasilan, atau data Insights. Jangan menebak. Untuk gaya bahasa, minta 3 postingan asli dan tiru panjang kalimat, sapaan, dan kosakatanya.
 
 ## 2. Pilih satu jalur penghasilan
 

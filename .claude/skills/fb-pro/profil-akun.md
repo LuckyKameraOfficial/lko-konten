@@ -1,4 +1,6 @@
-# Profil akun FB Pro
+# Templat profil akun FB Pro
+
+Salin ke `profil-akun.lokal.md`, lalu isi di sana. Jangan isi file ini, karena repo publik.
 
 - **Niche / topik utama:** BELUM DIISI
 - **Format andalan (Reels / foto / status teks):** BELUM DIISI
